@@ -187,20 +187,9 @@ To prevent runaway LLM API bills—particularly under lifetime pricing—Mindust
 
 | Tier | Pricing (USD / Approx. HKD) | Core Entitlements & Cost Guardrails | Unit Cost & Gross Margin Estimate |
 | :--- | :--- | :--- | :--- |
-| Free Tier | $0 | • Unlimited local bubble capture, 5-color tags, manual tether & fusion
-• Zero active AI calls (eliminates free-tier API abuse)
-• Subtle corner brand watermark on shared constellation exports for viral growth | • Server & storage cost: ~$0
-• Commercial Role: Zero-marginal-cost, high-trust acquisition funnel |
-| Pro Subscription
-(Monthly / Annual) | $2.99 / mo (~HK$23)
-$19.99 / yr (~HK$156) | • Cross-device real-time cloud sync & dual backup (Supabase)
-• Full access to all multi-universe dynamic skins & sound packs
-• AI Collision Assistant (150 frontier commercial LLM calls/month) | • At ~$0.002/call, max monthly AI cost is $0.30 / user
-• Maintains > 80% gross margin after DB and payment processing fees |
-| Indie Lifetime
-(One-Time) | $39.99 One-Time (~HK$312) | • Permanent cloud sync & all existing theme skins
-• AI Soft Limit: First 50 calls/month use frontier commercial LLMs; excess calls auto-downgrade seamlessly to lightweight open-source/local semantic models | • Caps long-term variable API cost strictly under $0.10 / month
-• Eliminates late-stage cash-flow bankruptcy risk common in lifetime deals |
+| **Free Tier** | **`$0`** | • Unlimited local bubble capture, 5-color tags, manual tether & fusion<br>• **Zero active AI calls** (eliminates free-tier API abuse)<br>• Subtle corner brand watermark on shared constellation exports for viral growth | • Server & storage cost: **`~$0`**<br>• Commercial Role: Zero-marginal-cost, high-trust acquisition funnel |
+| **Pro Subscription**<br>*(Monthly / Annual)* | **`$2.99 / mo`** *(~HK$23)*<br>**`$19.99 / yr`** *(~HK$156)* | • Cross-device real-time cloud sync & dual backup (`Supabase`)<br>• Full access to all multi-universe dynamic skins & sound packs<br>• **AI Collision Assistant** (`150` frontier commercial LLM calls/month) | • At `~$0.002/call`, max monthly AI cost is **`$0.30 / user`**<br>• Maintains **`> 80%` gross margin** after DB and payment processing fees |
+| **Indie Lifetime**<br>*(One-Time)* | **`$39.99 One-Time`** *(~HK$312)* | • Permanent cloud sync & all existing theme skins<br>• **AI Soft Limit**: First `50` calls/month use frontier commercial LLMs; excess calls auto-downgrade seamlessly to lightweight open-source/local semantic models | • Caps long-term variable API cost strictly under **`$0.10 / month`**<br>• Eliminates late-stage cash-flow bankruptcy risk common in lifetime deals |
 
 
 ## 6. Risk Assessment & Systematic Mitigation Matrix
